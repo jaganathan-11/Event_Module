@@ -1,0 +1,21 @@
+{
+  "name": "event-module-demo",
+  "version": "1.0.0",
+  "description": "Event management demo with React frontend and Node.js backend",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["react", "nodejs", "mongodb", "redis", "event-management"],
+  "author": "",
+  "license": "MIT"
+}

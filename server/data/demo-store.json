@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "_id": "e36b2a6a-58d1-4f33-b89c-62725609ff75",
+      "eventName": "Demo Event",
+      "description": "Smoke test event",
+      "speakerRequired": false,
+      "speakerName": null,
+      "speakerOrganization": null,
+      "speakerDesignation": null,
+      "hostRole": "ADO",
+      "hostName": null,
+      "audience": "All",
+      "eventDate": "2026-04-02",
+      "startTime": "10:00",
+      "duration": 60,
+      "imageUrl": null,
+      "accessMode": "registration_required",
+      "meetingLink": "https://meet.google.com/pkn-zptw-yjt?authuser=4",
+      "publicSlug": "7b6a859c1884b9e18e0c",
+      "registrationSlug": "d2f5eaa9ce39d1539570",
+      "qrCodeData": "data:image/png;base64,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",
+      "createdAt": "2026-04-01T13:58:31.206Z",
+      "updatedAt": "2026-04-01T13:58:31.206Z"
+    },
+    {
+      "_id": "59a1e580-b230-423e-b299-50405c1bdc89",
+      "eventName": "Leader ship",
+      "description": "test",
+      "speakerRequired": true,
+      "speakerName": "Jaganathan",
+      "speakerOrganization": "aimwindow",
+      "speakerDesignation": "Manager",
+      "hostRole": "ADMIN",
+      "hostName": "Haritha Nair",
+      "audience": "Student",
+      "eventDate": "2026-04-04",
+      "startTime": "10:00",
+      "duration": 60,
+      "imageUrl": null,
+      "accessMode": "registration_required",
+      "meetingLink": "https://meet.google.com/pkn-zptw-yjt?authuser=4",
+      "publicSlug": "08c8c803c4e2480dd7d2",
+      "registrationSlug": "0d38f1f287c609a720a7",
+      "qrCodeData": "data:image/png;base64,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",
+      "createdAt": "2026-04-01T14:00:28.645Z",
+      "updatedAt": "2026-04-01T14:00:28.645Z"
+    }
+  ],
+  "participants": [
+    {
+      "_id": "03dbc6ac-dc7c-4d43-92c6-c6d7b88c5366",
+      "eventId": "59a1e580-b230-423e-b299-50405c1bdc89",
+      "name": "Jagan Ganesan",
+      "email": "jagan@gmail.com",
+      "mobileNumber": "989889898",
+      "normalizedEmail": "jagan@gmail.com",
+      "normalizedMobile": "989889898",
+      "source": "link",
+      "registeredAt": "2026-04-01T14:02:26.018Z",
+      "createdAt": "2026-04-01T14:02:26.021Z",
+      "updatedAt": "2026-04-01T14:02:26.021Z"
+    }
+  ]
+}
